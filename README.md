@@ -1,4 +1,4 @@
-# Faster R-CNN CAD Drawing Object Detector - Kenneth Vuong
+# Faster R-CNN CAD Drawing Object Detector
 
 This repo accomplishes a complete training + evaluation pipeline for an object detection model for CAD drawings using
 `torchvision`'s Faster R-CNN (ResNet50-FPN) model pretrained on the COCO dataset. It utilizes the
