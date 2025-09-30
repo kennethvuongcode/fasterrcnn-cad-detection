@@ -1,7 +1,7 @@
 # paths
 train_path: 'data/train'
 val_path: 'data/val'
-model_output_path: './outputs/config5'
+model_output_path: './outputs/config8'
 
 # training hyperparameters
 epochs: 15
